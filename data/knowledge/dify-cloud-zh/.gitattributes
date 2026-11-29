@@ -1,0 +1,4 @@
+# The source manifest records the exact bytes of these files.
+documents/*.md -text
+originals/*.mdx -text
+LICENSE-CC-BY-4.0.txt -text
