@@ -103,9 +103,9 @@
       "download_url": "https://raw.githubusercontent.com/langgenius/dify-docs/9b666acf0a07a4f93e2d14ca9914a1ca227e2f93/zh/cloud/use-dify/workspace/app-management.mdx",
       "documentation_url": "https://docs.dify.ai/zh/cloud/use-dify/workspace/app-management",
       "original_bytes": 5194,
-      "document_bytes": 4748,
+      "document_bytes": 4817,
       "original_sha256": "2a16c12dc7b0b51a4e75cebde00309b29e1932b6185b6dffec7da0db53466cba",
-      "document_sha256": "081dd46193eac85b52fb05ef3646be3aadfb98bab604c95cff95a797ea0dc92d"
+      "document_sha256": "9ccab4928782ee3a28a737b6664ac50a752f14ae19b005759f50fa98f52baa34"
     },
     {
       "id": "07-model-providers",

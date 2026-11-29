@@ -5,7 +5,7 @@
 > 下载日期：2026-10-26；上游提交：`9b666acf0a07a4f93e2d14ca9914a1ca227e2f93`。
 > 本文为格式整理版本：保留正文、FAQ、表格与警告，移除展示组件和截图引用；原文见 [MDX](../originals/06-app-management.mdx)。
 
-> 本文档由 AI 自动翻译。如有任何不准确之处，请参考 [英文原版](https://docs.dify.ai/en/cloud/use-dify/workspace/app-management)。
+> 本文档由 AI 自动翻译。如有任何不准确之处，请参考 [英文原版](https://github.com/langgenius/dify-docs/blob/9b666acf0a07a4f93e2d14ca9914a1ca227e2f93/en/cloud/use-dify/workspace/app-management.mdx)。
 
 良好的应用管理对高效的 AI 开发至关重要。Dify 提供了全面的工具来组织、共享和维护你在整个生命周期中的应用。
 
