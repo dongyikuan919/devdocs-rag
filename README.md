@@ -4,6 +4,24 @@
 
 > 当前状态：已准备仓库和 15 篇中文知识资料；应用代码与问答功能尚未实现。以下能力为计划。
 
+## 快速验证知识资料
+
+在仓库根目录执行以下命令。只需要 Python 3.9 或更高版本，无需联网、安装依赖或配置模型密钥。
+
+```bash
+python3 scripts/verify_snapshot.py
+```
+
+当前快照的预期输出为
+
+```text
+OK: 15 document pairs and license verified against sources.json (9b666acf0a07a4f93e2d14ca9914a1ca227e2f93)
+```
+
+[校验脚本](scripts/verify_snapshot.py) 按 [sources.json](data/knowledge/dify-cloud-zh/sources.json) 核对整理稿和原文的字节数、SHA-256、来源链接，以及原文和许可文件的 Git 对象 ID。校验失败会显示原因并以非零状态退出。校验通过表示本地文件与清单一致，无法证明上游文档仍是这个版本。
+
+用 `python3 -m unittest discover -s tests -v` 运行测试。测试在临时副本中模拟内容被改动、文件缺失和清单错误。
+
 ## 项目目标
 
 完成一个能运行、能演示、能解释技术取舍的 Java AI 应用。协作按「实现一版 → 运行体验 → 修正问题 → 补充测试和说明」推进，围绕实际项目整理面试讲解材料。
